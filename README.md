@@ -8,7 +8,7 @@ Part of **CNCF Project Focus** series, exploring cloud-native technologies in de
 
 This repository contains learning materials and educational examples for **Fluid**, the CNCF project for dataset orchestration and caching on Kubernetes.
 
-**Educational focus.** Real code and examples.
+**Labs.** This episode follows four official Fluid tutorials (Quick Start, Accelerate Data Accessing, Data Preloading, Cache Co-locality), and the timings in the carousel come from them. Start at [fluid-cloudnative.github.io/docs](https://fluid-cloudnative.github.io/docs).
 
 ### [carousel/](./carousel)
 
