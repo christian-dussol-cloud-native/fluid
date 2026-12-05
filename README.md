@@ -12,7 +12,7 @@ This repository contains learning materials and educational examples for **Fluid
 
 ### [carousel/](./carousel)
 
-The episode carousel: [CNCF Project Focus #8 - Fluid](./carousel/CNCF%20Project%20Focus%20%238%20-%20Fluid.pdf)
+The episode carousel: [CNCF Project Focus #8: Fluid](./carousel/cncf-project-focus-08-fluid.pdf)
 
 ## 📚 Learning Modules
 
@@ -22,11 +22,9 @@ Modules will be added progressively as part of the CNCF Project Focus series.
 
 This repository provides **learning materials and reference implementations**. Always review and adapt code to your specific requirements before using in production.
 
-## License
+## Licenses
 
-This repository is licensed under Creative Commons Attribution-ShareAlike 4.0 International License.
-
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+Code (manifests, scripts, configuration) is licensed under the [Apache License 2.0](./LICENSE). Documentation and the carousel are licensed under [CC BY-SA 4.0](./LICENSE-content).
 
 ## 👤 Author
 
